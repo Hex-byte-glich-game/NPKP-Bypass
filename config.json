@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "update_interval": 3600,
+  "server": "https://.com/api/",
+  "enabled": true
+}

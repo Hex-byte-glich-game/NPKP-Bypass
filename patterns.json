@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "signatures": [
+    {
+      "name": "anticheat_main",
+      "module": "NPKP.exe",
+      "pattern": "48 8B 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 84 C0 74 ?? 48 8D 15",
+      "offset": 0,
+      "patch": [144,144,144,144,144],
+      "patchSize": 5,
+      "enabled": true
+    },
+    {
+      "name": "debugger_check",
+      "module": "NPKP.exe",
+      "pattern": "65 48 8B 04 25 60 00 00 00 44 38 78 02 75",
+      "offset": 12,
+      "patch": [235],
+      "patchSize": 1,
+      "enabled": true
+    },
+    {
+      "name": "enum_windows_call1",
+      "module": "NPKP.exe",
+      "pattern": "FF 15 ?? ?? ?? ?? 49 8B CD E8",
+      "offset": 0,
+      "patch": [144,144,144,144,144,144],
+      "patchSize": 6,
+      "enabled": true
+    },
+    {
+      "name": "enum_windows_call2",
+      "module": "NPKP.exe",
+      "pattern": "48 8D 0D ?? ?? ?? ?? FF 15 ?? ?? ?? ?? 0F 57 C0",
+      "offset": 5,
+      "patch": [144,144,144,144,144],
+      "patchSize": 5,
+      "enabled": true
+    },
+    {
+      "name": "wintrust_check",
+      "module": "NPKP.exe",
+      "pattern": "E8 ?? ?? ?? ?? 85 DB 0F 94 C0 48 8B 4D 47",
+      "offset": 0,
+      "patch": [184,1,0,0,0,144],
+      "patchSize": 6,
+      "enabled": true
+    },
+    {
+      "name": "cheat_scanner",
+      "module": "NPKP.exe",
+      "pattern": "55 57 41 54 41 56 41 57 48 8D 68 A1 48 81 EC E0 00",
+      "offset": 0,
+      "patch": [49,192,195],
+      "patchSize": 3,
+      "enabled": true
+    },
+    {
+      "name": "module_check",
+      "module": "NPKP.exe",
+      "pattern": "E8 ?? ?? ?? ?? 85 C0 0F 84 FA 03 00 00",
+      "offset": 0,
+      "patch": [49,192,195],
+      "patchSize": 3,
+      "enabled": true
+    }
+  ]
+}
